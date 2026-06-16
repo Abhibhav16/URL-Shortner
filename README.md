@@ -4,7 +4,7 @@ ZipLnk is a premium, high-performance link management platform. It offers a stun
 
 ---
 
-## 🚀 Key Features
+## Key Features
 
 * **Premium Red & Black Glassmorphism**: High-contrast, dark-mode design with glowing red indicators, frosted-glass cards, and ambient background blurs.
 * **Responsive Dashboard Stack**: A vertical-stacked layout providing maximum workspace width for analytics tables, eliminating clipped data.
@@ -16,7 +16,7 @@ ZipLnk is a premium, high-performance link management platform. It offers a stun
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Frontend
 * **Core**: React 18, Vite
@@ -32,7 +32,7 @@ ZipLnk is a premium, high-performance link management platform. It offers a stun
 
 ---
 
-## ⚙️ Project Setup
+## Project Setup
 
 ### 1. Prerequisites
 Ensure you have **Node.js** (v18+) and **MongoDB** installed and running locally.
@@ -76,7 +76,7 @@ Ensure you have **Node.js** (v18+) and **MongoDB** installed and running locally
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 ├── Avatars/                 # Source directories for profile avatars
@@ -106,5 +106,5 @@ Ensure you have **Node.js** (v18+) and **MongoDB** installed and running locally
 
 ---
 
-## 🔒 Security & Safe Commits
+## Security & Safe Commits
 A root `.gitignore` is configured to ensure that local secrets (like `.env`) and dependency folders (`node_modules`) are **never** committed or pushed to your GitHub repository.
